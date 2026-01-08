@@ -1,0 +1,100 @@
+.product-form-wrapper {
+    --bg-dark: #0a0a0a;
+    --bg-card: #111111;
+    --bg-input: #1a1a1a;
+    --text-primary: #ffffff;
+    --text-secondary: #9ca3af;
+    --accent-color: #00d4ff;
+    --accent-hover: #00b8e6;
+    --border-color: #2a2a2a;
+    --success-color: #10b981;
+    --danger-color: #ef4444;
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    min-height: 100vh;
+    background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.03) 1px, transparent 0);
+    background-size: 40px 40px;
+  }
+  .product-form-wrapper .card-dark {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+  }
+  .product-form-wrapper .form-control-dark {
+    background-color: var(--bg-input) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-primary) !important;
+    transition: all 0.2s ease;
+  }
+  .product-form-wrapper .form-control-dark:focus {
+    background-color: var(--bg-input) !important;
+    border-color: var(--accent-color) !important;
+    box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.15) !important;
+    color: var(--text-primary) !important;
+  }
+  .product-form-wrapper .form-control-dark::placeholder {
+    color: var(--text-secondary) !important;
+  }
+  .product-form-wrapper .form-label-dark {
+    color: var(--text-secondary);
+    font-weight: 500;
+    font-size: 0.875rem;
+  }
+  .product-form-wrapper .btn-accent {
+    background-color: var(--accent-color);
+    border: none;
+    color: #000;
+    font-weight: 600;
+    transition: all 0.2s ease;
+  }
+  .product-form-wrapper .btn-accent:hover {
+    background-color: var(--accent-hover);
+    color: #000;
+    transform: translateY(-1px);
+  }
+  .product-form-wrapper .upload-area {
+    border: 2px dashed var(--border-color);
+    border-radius: 12px;
+    background-color: var(--bg-input);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .product-form-wrapper .upload-area:hover,
+  .product-form-wrapper .upload-area.dragover {
+    border-color: var(--accent-color);
+    background-color: rgba(0, 212, 255, 0.05);
+  }
+  .product-form-wrapper .text-accent {
+    color: var(--accent-color) !important;
+  }
+  .product-form-wrapper .text-muted-dark {
+    color: var(--text-secondary) !important;
+  }
+  .product-form-wrapper .price-preview {
+    background-color: var(--bg-input);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+  }
+  .product-form-wrapper .badge-success-dark {
+    background-color: var(--success-color);
+    color: #fff;
+  }
+  .product-form-wrapper .btn-remove {
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: var(--danger-color);
+    border: none;
+    color: #fff;
+    font-size: 18px;
+    line-height: 1;
+  }
+  .product-form-wrapper .btn-remove:hover {
+    background-color: #dc2626;
+    color: #fff;
+  }
